@@ -58,7 +58,7 @@ site's own code (see `shots-tool/shots.mjs`).
   directory and writes `dossier.json` with `buildDossier`
 - `vendor/makefun-frontend.ts` — kit file, copied unchanged
 - `app/index.html`, `app/style.css` — shell and styling
-- `app/data.js` — the 64 checked deals
+- `app/data.js` — the 65 checked deals
 - `app/views.js` — board and deal-page rendering
 - `app/main.js` — routing, search, filters and sorting
 - `screenshots/` — 4 renders: board, deal page, filtered board, phone view
