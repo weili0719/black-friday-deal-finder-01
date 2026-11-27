@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/Node-22%2B-green)](https://nodejs.org/)
 
-Black Friday deals that are *actually* deals. **64 offers** checked by hand on
+Black Friday deals that are *actually* deals. **65 offers** checked by hand on
 Black Friday itself (27 November 2026), each with its store, a link to it
 there, its sale price, its usual price, when the price was checked — and a
 verdict on whether the discount is real or just a sticker.
